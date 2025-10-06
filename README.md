@@ -16,7 +16,7 @@ With hands-on experience in ethical hacking tools and a curious mindset, I love 
 ---
 
 ### 🌟 Featured Project  
-**🔐 Cyber Recon Tool (Sample Project)**  
+**🔐 Cyber Recon Tool (Project)**  
 *A Python-based reconnaissance toolkit that automates basic OSINT and scanning tasks using Nmap, Shodan API, and Whois lookups.*  
 👉 *Demonstrates practical cybersecurity and automation skills.*  
 
