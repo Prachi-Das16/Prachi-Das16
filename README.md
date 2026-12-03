@@ -21,9 +21,9 @@ With hands-on experience in ethical hacking tools and a curious mindset, I love 
 
 ### 🌟 Featured Project  
 **🔐 AI-Based Phishing Detection System**  
-*A Python-based machine learning application that detects phishing and legitimate URLs using TF-IDF feature extraction and classification models.*  
-👉 *Achieved **96.56%** test accuracy using Multinomial Naive Bayes.*  
-🔗 [GitHub Repository]([YOUR_GITHUB_LINK](https://github.com/Prachi-Das16/AI-Phishing-Detection-System)) | [Live Demo]([https://ai-phishing-detection-system.streamlit.app/])
+*A Python-based ML application that detects phishing and legitimate URLs using TF-IDF feature extraction and machine learning models.*  
+👉 *Achieved 96.56% test accuracy using Multinomial Naive Bayes.*  
+🔗 [GitHub Repository](https://github.com/Prachi-Das16/AI-Phishing-Detection-System) | [Live Demo](https://ai-phishing-detection-system.streamlit.app/)
 
 ---
 
