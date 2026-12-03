@@ -9,7 +9,7 @@ With hands-on experience in ethical hacking tools and a curious mindset, I love 
 
 ### 🛠️ Tech Stack & Tools  
 💻 **Programming & Scripting:** Python, Bash, Linux, Kali Linux  
-🧰 **Cybersecurity Tools:** Nmap, Burp Suite, Wireshark, Nessus, Splunk 
+🧰 **Cybersecurity Tools:** Nmap, Burp Suite, Wireshark, Nessus, Splunk  
 ☁️ **Security Domains**: VAPT, OWASP Top 10, Network Security, Vulnerability Assessment, Incident Response 
 
 🤖 Interested in identifying security weaknesses, analyzing threats, and improving application and network security.
