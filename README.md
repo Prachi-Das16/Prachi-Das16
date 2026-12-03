@@ -8,18 +8,22 @@ With hands-on experience in ethical hacking tools and a curious mindset, I love 
 ---
 
 ### 🛠️ Tech Stack & Tools  
-💻 **Programming & Scripting:** Python, Bash, Linux, Kali Linux  
-🧰 **Cybersecurity Tools:** Nmap, Burp Suite, Wireshark, Nessus, Splunk  
-☁️ **Security Domains**: VAPT, OWASP Top 10, Network Security, Vulnerability Assessment, Incident Response 
+**Programming & Scripting:** Python, Bash, Linux, Kali Linux  
+**Operating Systems:** Linux, Kali Linux, Windows  
+**Cybersecurity Tools:** Nmap, Burp Suite, Wireshark, Nessus, Splunk, SIEM  
+**Core Security Concepts:** TCP/IP, DNS, HTTP/HTTPS, Authentication, Network Protocols, Log Analysis
+**Security Domains**: VAPT, OWASP Top 10, Network Security, Vulnerability Assessment, Incident Response  
+**Security Lab Environments:** Metasploitable, DVWA, OWASP Juice Shop
 
-🤖 Interested in identifying security weaknesses, analyzing threats, and improving application and network security.
+**Interests:** Cybersecurity | AI | GenAI | Machine Learning | Linux | Cloud
 
 ---
 
 ### 🌟 Featured Project  
-**🔐 Cyber Recon Tool (Project)**  
-*A Python-based reconnaissance toolkit that automates basic OSINT and scanning tasks using Nmap, Shodan API, and Whois lookups.*  
-👉 *Demonstrates practical cybersecurity and automation skills.*  
+**🔐 AI-Based Phishing Detection System**  
+*A Python-based machine learning application that detects phishing and legitimate URLs using TF-IDF feature extraction and classification models.*  
+👉 *Achieved **96.56%** test accuracy using Multinomial Naive Bayes.*  
+🔗 [GitHub Repository]([YOUR_GITHUB_LINK](https://github.com/Prachi-Das16/AI-Phishing-Detection-System)) | [Live Demo]([https://ai-phishing-detection-system.streamlit.app/])
 
 ---
 
