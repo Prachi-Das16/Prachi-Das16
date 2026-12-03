@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Prachi Das  
 
-🚀 **Cybersecurity Enthusiast | Exploring the Intersection of Security, AI, and Innovation**  
+🚀 **Cybersecurity Analyst | Exploring the Intersection of Security, AI, and Innovation with Python**  
 
 I’m passionate about securing the digital world while continuously learning emerging technologies like AI and Machine Learning.  
 With hands-on experience in ethical hacking tools and a curious mindset, I love uncovering vulnerabilities, solving challenges, and contributing to secure, smarter systems.  
@@ -8,10 +8,11 @@ With hands-on experience in ethical hacking tools and a curious mindset, I love 
 ---
 
 ### 🛠️ Tech Stack & Tools  
-💻 **Languages & Platforms:** Python, Linux, Kali Linux  
-🧰 **Cybersecurity Tools:** Nmap, Burp Suite, Wireshark, Google Dorks, OSINT Framework  
-☁️ **Other Skills:** Cloud Basics (AWS), Zoho Tools (Trainer Central, Campaigns), Canva, Figma, Movavi Video Editor  
-🤖 **Interests:** Cybersecurity | AI | GenAI | Machine Learning | Linux  
+💻 **Programming & Scripting:** Python, Bash, Linux, Kali Linux  
+🧰 **Cybersecurity Tools:** Nmap, Burp Suite, Wireshark, Nessus, Splunk 
+☁️ **Security Domains**: VAPT, OWASP Top 10, Network Security, Vulnerability Assessment, Incident Response 
+
+🤖 Interested in identifying security weaknesses, analyzing threats, and improving application and network security.
 
 ---
 
